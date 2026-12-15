@@ -1,0 +1,11 @@
+[workspace]
+resolver = "3"
+members = ["app", "tiles"]
+
+[workspace.package]
+edition = "2024"
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
+debug = "line-tables-only"
